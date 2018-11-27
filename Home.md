@@ -1,0 +1,4 @@
+Welcome to the FaW-MC_MOD-1.7.10src wiki!
+#### Ever woke up in the morning in front of your pc screen listening to the nostalgic Minecraft soundtrack and wondering if you could ever join th crusade and fight to win back the holy land from the Moslem armies? Probably not. But should you think back over what medieval society was like, you may be potentially wishing to experience the high life of nobility, or the vivid experience of a mighty battle. Where else better to look! Download this mod today for Minecraft 1.7.10 and experience the thirteenth centaury to its full and try to expand your kingdom before the enemy takes you!
+
+This wiki is to provide helpful insights on how to craft features, find servers, biome profiles and many more. Every little bitty thing about this mod can be found here in the case that you may get stuck in the attempt to smith a brass hilted refined steel german falchion with ash grip. So go on and discover your story. 
