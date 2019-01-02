@@ -4,7 +4,7 @@ The "Faith and War" Mod team consists of four initial members: Owen, Ian, Louis,
 
 Owen is the prime texturer for the mod meaning that he does all the aesthetical designs of every feature. He also helps to discuss and plan new features and is responsible for the complete feature list as the design specification of each beta release. Owen had previously worked on the textures for other previous mods and indie games, and even before them he did MC skin commissions. Owen and Louis first came up with the idea of the mod together and invited past friends Havard and Ian to help bring the mod to life. Owen has his own YouTube channel and plans to do feature showcases of the mod there to promote the mod.
 
-#### Ian "DeathMuffin77" [US] 15
+#### Ian "DeathMuffin77" [US] 16
 
 Ian is responsible for all the main coding structure, but does his best to share his coding knowledge with his peers so that time spent into the coding of the mod can be sped up effectively. Ian had been working on mods and plugins before "Faith and War" and aspires to develop his knowledge on the subject accordingly. He continues to learn new lines of code that helps make this modding experience into a reality. When offered, he reluctantly joined the mod after already previously met the rest of the mod team in earlier collaboration with Biomaps. Some planned features are considered very intense in the coding aspect, yet Ian assures confidence that time will let him learn all the code he needs. 
 
